@@ -1,0 +1,20 @@
+{
+  "name": "kling-ai",
+  "author": "Wlain",
+  "description": "Official Kling AI (Global) agent skill for Kling 3.0 / O1 video generation, Image 4.0 creation, storyboard planning, and OAuth 2.1 Streamable HTTP MCP workflows",
+  "repository": "https://github.com/klingai-tech/claude-plugin",
+  "commit": "6c6348076b03f5e713399b1bd7e1d8b770115bc1",
+  "skill_path": "skills/kling-ai",
+  "version": "1.4.0",
+  "license": "MIT",
+  "tags": [
+    "ai-video",
+    "image-generation",
+    "kling",
+    "mcp",
+    "multimodal",
+    "creative"
+  ],
+  "security_verdict": "pass",
+  "published_at": "2026-12-05T22:45:00Z"
+}
